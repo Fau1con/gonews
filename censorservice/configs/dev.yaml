@@ -1,0 +1,13 @@
+grpc:
+  address: ":50051"
+
+censor:
+  banned_words:
+    - "спам"
+    - "мошен"
+    - "лохотрон"
+    - "обман"
+    - "scam"
+    - "spam"
+
+
